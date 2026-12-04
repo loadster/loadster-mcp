@@ -2,7 +2,7 @@
 
 [Loadster](https://loadster.com) is a cloud load testing and monitoring platform. Its built-in
 [Model Context Protocol](https://modelcontextprotocol.io/) (MCP) server lets AI agents like Claude, ChatGPT, Codex,
-Grok / Cursor, and VS Code write and play load test scripts, build load test scenarios, set up monitors, and analyze
+Grok, and VS Code write and play load test scripts, build load test scenarios, set up monitors, and analyze
 results in your Loadster account.
 
 This repository is the public home for connecting to that server: setup snippets for each client, the Claude Code
