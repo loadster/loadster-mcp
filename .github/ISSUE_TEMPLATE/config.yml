@@ -5,7 +5,7 @@ contact_links:
     about: Setup problems, account questions, feature requests, and anything about the hosted server go to Loadster support.
   - name: Loadster manual, AI Assistants & MCP chapter
     url: https://loadster.com/manual/mcp/
-    about: Current setup steps for Claude, ChatGPT, Codex, Cursor, VS Code, and other clients.
+    about: Current setup steps for Claude, ChatGPT, Codex, Grok / Cursor, VS Code, and other clients.
   - name: Report a security issue
     url: https://loadster.com/legal/vulnerability-disclosure-policy/
     about: Please don't file security reports as public issues. Email security@loadster.com instead.

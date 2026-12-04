@@ -2,7 +2,7 @@
 
 [Loadster](https://loadster.com) is a cloud load testing and monitoring platform. Its built-in
 [Model Context Protocol](https://modelcontextprotocol.io/) (MCP) server lets AI agents like Claude, ChatGPT, Codex,
-Cursor, and VS Code write and play load test scripts, build load test scenarios, set up monitors, and analyze
+Grok / Cursor, and VS Code write and play load test scripts, build load test scenarios, set up monitors, and analyze
 results in your Loadster account.
 
 This repository is the public home for connecting to that server: setup snippets for each client, the Claude Code
@@ -124,12 +124,14 @@ If the plugin isn't available on your ChatGPT account, you can still add Loadste
 `https://api.loadster.com/mcp`, then add it to a new conversation from the tools menu and approve the OAuth
 connection.
 
-## Connecting Cursor to Loadster
+## Connecting Grok and Cursor to Loadster
 
-[![Install in Cursor](https://cursor.com/deeplink/mcp-install-dark.svg)](cursor://anysphere.cursor-deeplink/mcp/install?name=loadster&config=eyJ1cmwiOiJodHRwczovL2FwaS5sb2Fkc3Rlci5jb20vbWNwIn0=)
+<a id="connecting-cursor-to-loadster"></a>
+
+[![Install in Grok / Cursor](https://cursor.com/deeplink/mcp-install-dark.svg)](cursor://anysphere.cursor-deeplink/mcp/install?name=loadster&config=eyJ1cmwiOiJodHRwczovL2FwaS5sb2Fkc3Rlci5jb20vbWNwIn0=)
 
 Or add it to `.cursor/mcp.json` in your project (or `~/.cursor/mcp.json` for all projects) and approve the OAuth
-connection when Cursor first connects:
+connection when Grok or Cursor first connects:
 
 ```json
 {
@@ -142,7 +144,7 @@ connection when Cursor first connects:
 ```
 
 To use a personal access token instead, add `"headers": { "Authorization": "Bearer ${env:LOADSTER_MCP_TOKEN}" }` and set
-`LOADSTER_MCP_TOKEN` in the environment before starting Cursor.
+`LOADSTER_MCP_TOKEN` in the environment before starting Grok or Cursor. Grok uses the same install link and config file.
 
 ## Connecting VS Code to Loadster
 

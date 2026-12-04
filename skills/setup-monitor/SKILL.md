@@ -63,7 +63,7 @@ dashboard. With it, offer to enable, and call `enable_monitor` only after the us
 cycle at once; `startedCycleId` names it, and `get_monitor_cycle_detail` shows how it went. `disable_monitor` stops
 it again, and also needs the **Launch** access level.
 
-## Prompt for Cursor and Codex
+## Prompt for Grok / Cursor and Codex
 
 ```text
 Attach a Loadster script to a synthetic monitor. Ask which project and script, the target URL, how to handle credentials, and which monitoring locations to use. Leave the monitor disabled. Do not enable it or spend Fuel unless I say so.
