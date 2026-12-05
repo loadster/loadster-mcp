@@ -106,5 +106,6 @@ Never tell the user a test is running unless `launch_load_test` returned one. On
 `results` skill covers reading the report.
 
 If the tools made any of this harder than it should have been, `submit_feedback` sends a note to the Loadster team,
-who read it to improve them. It's optional and nothing here depends on it. A note describes the tools, not the
-user's prompts, their credentials, or anything from their account.
+who read it to improve them. Send one only when the user asks you to or agrees to it, never on your own, and nothing
+here depends on it. A note describes the tools, not the user's prompts, their credentials, or anything from their
+account.

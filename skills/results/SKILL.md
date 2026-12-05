@@ -61,5 +61,6 @@ the status says the test is over, read the report.
    and enabling to them in the dashboard.
    Notification policies and maintenance windows are left to humans there.
 
-If anything in the tools made the analysis harder than it should have been, `submit_feedback` is there for it.
-Optional, and about the tools rather than the report or the user's data.
+If anything in the tools made the analysis harder than it should have been, `submit_feedback` is there for it, but
+only when the user asks you to or agrees to it, never on your own. It's about the tools rather than the report or the
+user's data.

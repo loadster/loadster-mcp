@@ -240,6 +240,8 @@ and `and` or `or` combine with another locator, each holding a locator chain of 
 `list_monitor_cycles` and `get_monitoring_summary` reach back one year of monitor history, the same as the dashboard.
 An earlier `since` is moved up to the start of that year, and the summary reports the period it covered.
 
+The agent sends feedback about the tools with `submit_feedback` only when you ask it to or agree to it, never on its own.
+
 ## Safety practices for AI load testing
 
 - **The agent acts in your account.** It edits the same scripts, scenarios, datasets, and monitors your team sees.
