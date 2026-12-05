@@ -232,6 +232,9 @@ destructive because a stopped load test or play can't be resumed, so those clien
 Each tool's input schema declares the JSON Schema version it's written in
 (`"$schema": "https://json-schema.org/draft/2020-12/schema"`), and dates in tool results are UTC and end in `Z`.
 
+Browser scripts an agent writes can use nested locators, as in Playwright: a `filter` can take `has` or `hasNot`,
+and `and` or `or` combine with another locator, each holding a locator chain of its own.
+
 ## Safety practices for AI load testing
 
 - **The agent acts in your account.** It edits the same scripts, scenarios, datasets, and monitors your team sees.
