@@ -65,7 +65,7 @@ This skill does not launch the test. Do not tell the user a test is running. Wit
 launch and follow `load-test` once they agree. Without it, the launch button is theirs, in the dashboard. After
 the test has run, `results` covers the report.
 
-## Prompt for Cursor and Codex
+## Prompt for Grok / Cursor and Codex
 
 ```text
 Set up my first Loadster load test scenario. Ask which project and script to use, how many bots, the ramp, the duration, and the region. Report any Fuel estimate and launch blockers. Do not launch the test or spend Fuel.

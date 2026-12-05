@@ -88,7 +88,7 @@ Summarize the script, what it does, and what the play showed, and give them the 
 Point them at `setup-scenario` to shape a load test, or `setup-monitor` to attach the script to a monitor. This skill
 does not launch a test or enable a monitor.
 
-## Prompt for Cursor and Codex
+## Prompt for Grok / Cursor and Codex
 
 ```text
 Create my first Loadster script. Ask me the script type (if I say "browser script", ask whether I mean Browser Bot or Playwright), which project to use, the target URL, and how to handle credentials. Validate it, play it, and check the play status. Edit that script if it fails. Do not launch a test, enable a monitor, or spend Fuel.

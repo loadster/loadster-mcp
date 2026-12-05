@@ -58,9 +58,9 @@ Ask the user to run `/plugins` and install or open Loadster, approve the OAuth c
 If Loadster is already configured as an MCP server, including in the Codex IDE extension (which has no plugins),
 ask them to run `codex mcp login loadster`.
 
-## Cursor
+## Grok / Cursor
 
-Ask the user to approve the OAuth connection when Cursor prompts. The repository README has an install link. The
+Ask the user to approve the OAuth connection when Grok or Cursor prompts. The repository README has an install link. The
 same server in `.cursor/mcp.json`, or in `~/.cursor/mcp.json` for every project, is:
 
 ```json
@@ -74,7 +74,7 @@ same server in `.cursor/mcp.json`, or in `~/.cursor/mcp.json` for every project,
 ```
 
 To use a token instead, add the README's `Authorization` header (`Bearer ${env:LOADSTER_MCP_TOKEN}`) and set
-`LOADSTER_MCP_TOKEN` before starting Cursor. Never ask them to paste the token into the chat.
+`LOADSTER_MCP_TOKEN` before starting Grok or Cursor. Never ask them to paste the token into the chat.
 
 ## Personal access tokens
 
