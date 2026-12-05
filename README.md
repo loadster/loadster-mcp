@@ -235,6 +235,9 @@ Each tool's input schema declares the JSON Schema version it's written in
 Browser scripts an agent writes can use nested locators, as in Playwright: a `filter` can take `has` or `hasNot`,
 and `and` or `or` combine with another locator, each holding a locator chain of its own.
 
+`list_monitor_cycles` and `get_monitoring_summary` reach back one year of monitor history, the same as the dashboard.
+An earlier `since` is moved up to the start of that year, and the summary reports the period it covered.
+
 ## Safety practices for AI load testing
 
 - **The agent acts in your account.** It edits the same scripts, scenarios, datasets, and monitors your team sees.
